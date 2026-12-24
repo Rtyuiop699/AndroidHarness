@@ -2334,7 +2334,7 @@ private fun ChatScreenContent(
                                                     )
                                                 }
                                                 val edits = state.fileEditsByTurn[message.turnId].orEmpty()
-                                                if (isTurnFinal && !isTurnRunning && edits.isNotEmpty()) {
+                                                if (false && isTurnFinal && !isTurnRunning && edits.isNotEmpty()) {
                                                     FileEditsCard(
                                                         edits = edits,
                                                         onOpenFile = onOpenFile,
@@ -2342,7 +2342,7 @@ private fun ChatScreenContent(
                                                         modifier = Modifier.padding(top = 8.dp),
                                                     )
                                                 }
-                                                if (hasFinishedActivity) {
+                                                if (false && hasFinishedActivity) {
                                                     val userAt = turnFirstUserTimes[message.turnId]
                                                     Box(Modifier.padding(top = 18.dp)) {
                                                         TurnActivityCard(
@@ -2354,7 +2354,7 @@ private fun ChatScreenContent(
                                                         )
                                                     }
                                                 }
-                                                if (isTurnFinal && !isTurnRunning &&
+                                                if (false && isTurnFinal && !isTurnRunning &&
                                                     (edits.isNotEmpty() || turnVerification[message.turnId].orEmpty().isNotEmpty())) {
                                                     com.androidharness.app.ui.chat.components.VerificationCard(turnVerification[message.turnId].orEmpty())
                                                 }
