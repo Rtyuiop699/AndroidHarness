@@ -32,7 +32,7 @@ internal fun ProviderFailureNotice(
     LaunchedEffect(busy) { if (busy) acknowledged = null }
     LaunchedEffect(error) {
         if (error != null && notice == null) {
-            snackbar.showSnackbar(error)
+            snackbar.showSnackbar(ChatErrorMessages.arabic(error))
             onDismiss()
         } else if (error != null && error == acknowledged) onDismiss()
     }
